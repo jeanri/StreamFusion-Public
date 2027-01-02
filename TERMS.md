@@ -14,6 +14,12 @@ StreamFusion ist ein Player. Er stellt keine Kanäle, Abonnements, Wiedergabelis
 
 Nutzen Sie ausschliesslich legale Quellen und gültige Zugriffsrechte. Halten Sie sich an das Urheberrecht und die Nutzungsbedingungen der Anbieter, einschliesslich der Beschränkungen für gleichzeitige Streams. Nehmen Sie Inhalte nur dann auf, laden Sie sie nur dann herunter, kopieren oder übertragen Sie sie nur dann, wenn dies zulässig ist. Umgehen Sie keine Zugriffskontrollen. Schützen Sie Ihre Zugangsdaten und sichern Sie Ihre Geräte, Ihr Netzwerk und Ihre Backups.
 
+### Verantwortung für externe Anbieter und Inhalte
+
+Sie wählen Ihre Anbieter und Medienquellen selbst. Sie sind dafür verantwortlich, vor der Nutzung zu prüfen, ob Sie auf die jeweiligen Inhalte zugreifen und diese wie vorgesehen nutzen dürfen. Die technische Unterstützung eines Anbieters durch StreamFusion bestätigt weder die Rechtmässigkeit seines Angebots noch Ihre Zugriffsrechte.
+
+Für Leistungen aus Ihrem Vertrag mit einem externen Anbieter ist dieser Anbieter zuständig. Soweit gesetzlich zulässig, haften wir weder für rechtswidrige Handlungen der Nutzer noch für Schäden, die der externe Anbieter verursacht. Dazu zählen etwa finanzielle Verluste durch gesperrte Zugänge oder eingestellte Dienste. Unsere Haftung für Vorsatz und grobe Fahrlässigkeit sowie sonstige zwingende gesetzliche Ansprüche bleiben unberührt.
+
 ### Anbieter und Metadaten
 
 Kompatibilität bedeutet keine Empfehlung. Verfügbarkeit, Qualität, Wiedergabe- und Programmdaten hängen von Dritten ab. Filminformationen und Bildmaterial können ungenau sein. Die Rechte verbleiben bei ihren jeweiligen Eigentümern. Bitte beachten Sie die bei den Auszügen angegebenen Quellen- und Lizenzhinweise.
@@ -39,6 +45,12 @@ StreamFusion is a player. It supplies no channels, subscriptions, playlists or f
 ### Permitted use
 
 Use only lawful sources and valid access rights. Follow copyright law and provider terms, including limits on simultaneous streams. Only record, download, copy or transfer content when permitted. Do not bypass access controls. Protect your credentials and secure your devices, network and backups.
+
+### Responsibility for external providers and content
+
+You choose your own providers and media sources. Before using any content, you are responsible for checking that you have permission to access it and use it as intended. Technical support for a provider in StreamFusion does not confirm that the provider’s offering is lawful or that you have access rights.
+
+Your external provider is responsible for delivering the services covered by your agreement with them. To the extent permitted by law, we disclaim liability for unlawful acts by users and for damage caused by external providers. This includes financial losses caused by suspended access or discontinued services. Our liability for wilful misconduct and gross negligence, as well as any other mandatory statutory claims, remains unaffected.
 
 ### Providers and metadata
 
